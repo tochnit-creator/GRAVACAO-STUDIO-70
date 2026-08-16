@@ -219,9 +219,9 @@
   #painel-abba .local-note{ font-size:12.5px; color: var(--muted2); border-top:1px solid var(--line); padding-top:16px; }
 
   #painel-abba .gallery{ display:grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  #painel-abba .gallery figure{ margin:0; grid-column: span 1; position:relative; border-radius:14px; overflow:hidden; border:1px solid var(--line); }
+  #painel-abba .gallery figure{ margin:0; grid-column: span 1; min-width:0; position:relative; border-radius:14px; overflow:hidden; border:1px solid var(--line); }
   #painel-abba .gallery figure:first-child{ grid-column: 1 / -1; }
-  #painel-abba .gallery img{ width:100%; height:100%; object-fit:cover; display:block; aspect-ratio: 16/10; filter: saturate(0.92) contrast(1.03); }
+  #painel-abba .gallery img{ width:100%; display:block; aspect-ratio: 16/10; object-fit:cover; filter: saturate(0.92) contrast(1.03); }
   #painel-abba .gallery figure:first-child img{ aspect-ratio: 16/8.5; }
   #painel-abba .gallery figcaption{
     position:absolute; left:0; right:0; bottom:0;
